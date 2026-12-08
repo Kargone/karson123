@@ -41,3 +41,7 @@ document.getElementById('todo-download').addEventListener('click', function() {
 document.getElementById('dadcalc-download').addEventListener('click', function() {
     window.location.href = "https://github.com/Kargone/DadCalcApp/releases";
 });
+
+document.getElementById('byu-campus').addEventListener('click', function() {
+    window.location.href = "https://byu-campus.netlify.app/";
+});
